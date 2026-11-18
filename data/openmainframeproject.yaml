@@ -3,8 +3,8 @@
   description: Training materials and labs for a "Getting Started" level course on
     COBOL
   category: Mainframe
-  logo_url: https://artwork.openmainframeproject.org/projects/cobol-pc/horizontal/color/cobol-pc-horizontal-color.svg
-  logo_url_dark: https://artwork.openmainframeproject.org/projects/cobol-pc/horizontal/color/cobol-pc-horizontal-color.svg
+  logo_url: https://artwork.openmainframeproject.org/projects/cobol-programming-course/horizontal/color/cobol-programming-course-horizontal-color.svg
+  logo_url_dark: https://artwork.openmainframeproject.org/projects/cobol-programming-course/horizontal/color/cobol-programming-course-horizontal-color.svg
   devstats_url: https://insights-v2.lfx.linuxfoundation.org/cobol-programming-course/trends
   maturity: active
   repositories:
@@ -665,10 +665,6 @@
     url: https://github.com/galasa-dev/helm
     exclude:
     - clomonitor
-  - name: test-release
-    url: https://github.com/galasa-dev/test-release
-    exclude:
-    - clomonitor
   - name: automation
     url: https://github.com/galasa-dev/automation
     exclude:
@@ -777,8 +773,8 @@
     perception and making materials more accessible to help more developers and students
     learn it on their mainframe journey.
   category: Mainframe
-  logo_url: https://artwork.openmainframeproject.org/working-groups/cobol-wg/horizontal/color/cobol-wg-horizontal-color.svg
-  logo_url_dark: https://artwork.openmainframeproject.org/working-groups/cobol-wg/horizontal/color/cobol-wg-horizontal-color.svg
+  logo_url: https://artwork.openmainframeproject.org/projects/cobol-working-group/horizontal/color/cobol-working-group-horizontal-color.svg
+  logo_url_dark: https://artwork.openmainframeproject.org/projects/cobol-working-group/horizontal/color/cobol-working-group-horizontal-color.svg
   devstats_url: none
   maturity: working-group
   repositories:

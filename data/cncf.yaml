@@ -4973,8 +4973,8 @@
   display_name: OpenChoreo
   description: OpenChoreo is an open-source internal developer platform (IDP).
   category: app definition
-  logo_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/openchoreo/icon/color/openchoreo-icon-color.svg
-  logo_dark_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/openchoreo/icon/white/openchoreo-icon-white.svg
+  logo_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/openriti/icon/color/openriti-icon-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/openriti/icon/white/openriti-icon-white.svg
   devstats_url: https://openchoreo.devstats.cncf.io/
   accepted_at: "2026-01-06"
   maturity: sandbox
@@ -5224,7 +5224,7 @@
   display_name: kbind
   description: An open source project that aims to provide better support for service providers and consumers that reside in distinct Kubernetes clusters
   category: provisioning
-  home_url: https://kube-bind.io
+  home_url: https://kbind.dev
   logo_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/kbind/icon/color/kbind-icon-color.svg
   devstats_url: https://kbind.devstats.cncf.io/
   accepted_at: "2026-03-12"
@@ -5240,7 +5240,7 @@
   description:  A high-performance file semantic layer for cloud object storage, integrated with high-speed cache
   category: runtime
   home_url: https://curvineio.github.io/
-  logo_url: https://raw.githubusercontent.com/CurvineIO/curvine-doc/main/static/img/curvine_logo.svg
+  logo_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/curvine/icon/color/curvine-icon-color.svg
   devstats_url: https://curvine.devstats.cncf.io/
   accepted_at: "2026-01-06"
   maturity: sandbox
@@ -5301,7 +5301,7 @@
   display_name: K2s
   description: Lightweight Kubernetes distribution for running mixed Windows and Linux workloads
   category: platform
-  home_url: https://siemens-healthineers.github.io/K2s/
+  home_url: https://k2s-project.github.io/k2s/
   logo_url: https://raw.githubusercontent.com/Siemens-Healthineers/K2s/main/docs/assets/logo.png
   devstats_url: https://k2s.devstats.cncf.io/
   accepted_at: "2026-09-28"
@@ -5363,7 +5363,7 @@
   description: A secure-by-default agent execution runtime for running millions of sandboxes
   category: orchestration
   home_url: https://github.com/agent-substrate/substrate
-  logo_url: https://raw.githubusercontent.com/agent-substrate/substrate/main/logo/ate-logo.svg
+  logo_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/agent-substrate/icon/color/agent-substrate-icon-color.svg
   devstats_url: https://agentsubstrate.devstats.cncf.io/
   accepted_at: "2026-09-28"
   maturity: sandbox
@@ -5423,8 +5423,8 @@
   description: Provider-neutral Kubernetes APIs and core controllers for virtual machine lifecycle management
   category: app definition
   home_url: https://github.com/vm-api/vm-api
-  logo_url: https://raw.githubusercontent.com/vm-api/vm-api/main/docs/assets/vm-api-logo.svg
-  logo_dark_url: https://raw.githubusercontent.com/vm-api/vm-api/main/docs/assets/vm-api-logo-white.svg
+  logo_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/vm-api/icon/color/vm-api-icon-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/vm-api/icon/white/vm-api-icon-white.svg
   devstats_url: https://vmapi.devstats.cncf.io/
   accepted_at: "2026-09-28"
   maturity: sandbox
@@ -5443,8 +5443,8 @@
   description: MatrixHub is an open-source, self-hosted, Hugging Face-compatible AI model registry and distribution layer for enterprise inference
   category: inference
   home_url: https://matrixhub.ai
-  logo_url: https://raw.githubusercontent.com/matrixhub-ai/matrixhub/main/docs/logo/icon/color/matrixhub-icon-color.svg
-  logo_dark_url: https://raw.githubusercontent.com/matrixhub-ai/matrixhub/main/docs/logo/icon/color/matrixhub-icon-colorlight.svg
+  logo_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/matrixhub/icon/color/matrixhub-icon-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/cncf/artwork/main/projects/matrixhub/icon/color/matrixhub-icon-colorlight.svg
   accepted_at: "2026-09-28"
   maturity: sandbox
   repositories:

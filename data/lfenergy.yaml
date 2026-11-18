@@ -116,10 +116,6 @@
     url: https://github.com/EVerest/everest-cmake
     exclude:
     - clomonitor
-  - name: repo-manifests
-    url: https://github.com/EVerest/repo-manifests
-    exclude:
-    - clomonitor
   - name: sphinx-multiversion
     url: https://github.com/EVerest/sphinx-multiversion
     exclude:
@@ -142,10 +138,6 @@
     - clomonitor
   - name: run-clang-format
     url: https://github.com/EVerest/run-clang-format
-    exclude:
-    - clomonitor
-  - name: doc-preview
-    url: https://github.com/EVerest/doc-preview
     exclude:
     - clomonitor
 - name: grid-e-xchange-fabric
@@ -186,18 +178,6 @@
     - clomonitor
   - name: gxf-java-utilities
     url: https://github.com/OSGP/gxf-java-utilities
-    exclude:
-    - clomonitor
-  - name: sng-coap-http-proxy
-    url: https://github.com/OSGP/sng-coap-http-proxy
-    exclude:
-    - clomonitor
-  - name: sng-crest-device-service
-    url: https://github.com/OSGP/sng-crest-device-service
-    exclude:
-    - clomonitor
-  - name: sng-crest-device-simulator
-    url: https://github.com/OSGP/sng-crest-device-simulator
     exclude:
     - clomonitor
   - name: chart-releaser-action
@@ -597,10 +577,6 @@
     url: https://github.com/sogno-platform/clonemapy
     exclude:
     - clomonitor
-  - name: dpsim-docs
-    url: https://github.com/sogno-platform/dpsim-docs
-    exclude:
-    - clomonitor
   - name: example-deployments
     url: https://github.com/sogno-platform/example-deployments
     exclude:
@@ -750,16 +726,8 @@
     url: https://github.com/com-pas/compas-sitipe-service
     exclude:
     - clomonitor
-  - name: compas-ui
-    url: https://github.com/com-pas/compas-ui
-    exclude:
-    - clomonitor
   - name: cross-framework-web-components
     url: https://github.com/com-pas/cross-framework-web-components
-    exclude:
-    - clomonitor
-  - name: com-pas-ui
-    url: https://github.com/com-pas/com-pas-ui
     exclude:
     - clomonitor
   - name: compas-plugin-template
@@ -772,10 +740,6 @@
     - clomonitor
   - name: .allstar
     url: https://github.com/com-pas/.allstar
-    exclude:
-    - clomonitor
-  - name: compas-developers
-    url: https://github.com/com-pas/compas-developers
     exclude:
     - clomonitor
 - name: dyna-o
@@ -1192,10 +1156,6 @@
     url: https://github.com/shapeshifter/tsc
     exclude:
     - clomonitor
-  - name: shapeshifter-library-api
-    url: https://github.com/shapeshifter/shapeshifter-library-api
-    exclude:
-    - clomonitor
   - name: .github
     url: https://github.com/shapeshifter/.github
     exclude:
@@ -1341,7 +1301,7 @@
   description: Open Source will speed technological innovation and enable the energy
     transition, globally.
   category: Energy Systems
-  logo_url: https://lfenergy.org/wp-content/uploads/sites/18/2024/01/gridvantage-horizontal-color-scaled.png
+  logo_url: https://artwork.lfenergy.org/projects/gridvantage/horizontal/color/gridvantage-horizontal-color.svg
   devstats_url: null
   maturity: sandbox
   repositories:

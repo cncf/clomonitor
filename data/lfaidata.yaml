@@ -2,8 +2,8 @@
   display_name: 1chipML
   description: 1chipML is a library for numerical crunching and machine learning on microcontrollers
   category: machine learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/1chipML/color/1chipML_color.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/1chipML/white/1chipML_white.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/onechipml/stacked/color/onechipml-stacked-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/onechipml/stacked/white/onechipml-stacked-white.svg
   accepted_at: "2022-04-07"
   maturity: sandbox
   repositories:
@@ -31,7 +31,7 @@
   description: Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams
   category: trusted & responsible ai
   home_url: https://adversarial-robustness-toolbox.org
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/adversarial-robustness-toolbox/icon/color/adversarial-robustness-toolbox-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/airobustness/icon/color/airobustness-icon-color.svg
   accepted_at: "2020-06-18"
   maturity: graduated
   repositories:
@@ -44,7 +44,7 @@
   display_name: AI Fairness 360 Toolkit
   description: A comprehensive set of fairness metrics for datasets and machine learning models, explanations for these metrics, and algorithms to mitigate bias in datasets and models
   category: trusted & responsible ai
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/ai-fairness-360/icon/color/ai-fairness-360-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/aifairness/icon/color/aifairness-icon-color.svg
   accepted_at: "2020-06-18"
   maturity: incubating
   repositories:
@@ -57,7 +57,7 @@
   display_name: AI Explainability 360 Toolkit
   description: Interpretability and explainability of data and machine learning models
   category: trusted & responsible ai
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/ai-explainability-360/icon/color/ai-explainability-360-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/aiexplainability/icon/color/aiexplainability-icon-color.svg
   accepted_at: "2020-06-18"
   maturity: incubating
   repositories:
@@ -112,8 +112,8 @@
   display_name: Artigraph
   description: Artigraph is a tool to improve the authorship, management, and quality of data. It emphasizes that the core deliverable of a data pipeline or workflow is the data, not the tasks
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/artigraph/icon/black/artigraph-black-icon.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/artigraph/icon/white/artigraph-white-icon.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/artigraph/icon/black/artigraph-icon-black.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/artigraph/icon/white/artigraph-icon-white.svg
   accepted_at: "2022-01-27"
   maturity: sandbox
   repositories:
@@ -166,8 +166,8 @@
   display_name: Egeria
   description: Open Metadata and Governance
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/egeria/icon/color/egeria-icon-color.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/egeria/icon/white/egeria-icon-white.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/odpi-egeria/icon/color/odpi-egeria-icon-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/odpi-egeria/icon/white/odpi-egeria-icon-white.svg
   accepted_at: "2020-09-24"
   maturity: graduated
   repositories:
@@ -261,7 +261,7 @@
   description: "JanusGraph: an open-source, distributed graph database"
   category: data
   logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/janusgraph/icon/color/janusgraph-icon-color.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/janusgraph/icon/color-white/janusgraph-icon-color-white.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/janusgraph/icon/color_white/janusgraph-icon-color_white.svg
   accepted_at: "2020-12-03"
   maturity: incubating
   repositories:
@@ -308,7 +308,7 @@
   display_name: Ludwig
   description: Ludwig is a toolbox that allows to train and evaluate deep learning models without the need to write code
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/ludwig/icon/ludwig-icon-empty.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/ludwig/icon/empty/ludwig-icon-empty.svg
   accepted_at: "2020-05-07"
   maturity: incubating
   repositories:
@@ -334,7 +334,7 @@
   display_name: Milvus
   description: An open source vector database powered by Faiss, NMSLIB and Annoy
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/milvus/icon/color/milvus-icon-color.png
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/lfai-milvus/icon/color/lfai-milvus-icon-color.png
   accepted_at: "2020-01-16"
   maturity: graduated
   repositories:
@@ -375,7 +375,7 @@
   display_name: ONNX
   description: Open standard for machine learning interoperability
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/onnx/icon/color/onnx-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/lfai-onnx/icon/color/lfai-onnx-icon-color.svg
   accepted_at: "2019-10-31"
   maturity: graduated
   repositories:
@@ -397,7 +397,7 @@
   display_name: OpenBytes
   description: This repo contains documentation related to the operation of the OpenBytes project
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/openbytes/icon/color/OpenBytes-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/graviti/icon/color/graviti-icon-color.svg
   accepted_at: "2021-10-21"
   maturity: sandbox
   repositories:
@@ -415,7 +415,7 @@
   description: OpenDS4All project, hosted by LF AI & Data
   category: data
   home_url: https://github.com/odpi/OpenDS4All
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/opends4all/icon/color/opends4all-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/odpi-opends4all/icon/color/odpi-opends4all-icon-color.svg
   accepted_at: "2020-09-24"
   maturity: incubating
   repositories:
@@ -428,7 +428,7 @@
   display_name: OpenLineage
   description: An Open Standard for lineage metadata collection
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/openlineage/horizontal/color/openlineage-horizontal-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/open-lineage/horizontal/color/open-lineage-horizontal-color.svg
   accepted_at: "2021-05-20"
   maturity: graduated
   repositories:
@@ -462,7 +462,7 @@
   display_name: RosaeNLG
   description: RosaeNLG is a Natural Language Generation library for node.js and browser rendering, based on the Pug template engine
   category: natural language processing
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/rosaenlg/icon/color/RosaeNLG-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/rosaenlg/icon/color/rosaenlg-icon-color.svg
   accepted_at: "2021-03-11"
   maturity: sandbox
   repositories:
@@ -491,7 +491,7 @@
 - name: sparklyr
   description: R interface for Apache Spark
   category: distributed computing
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/sparklyr/color/sparklyr-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/sparklyr/primary/color/sparklyr-primary-color.svg
   accepted_at: "2019-12-05"
   maturity: incubating
   repositories:
@@ -504,7 +504,7 @@
   display_name: Substra
   description: Substra is a framework for traceable ML orchestration on decentralized sensitive data
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/substra/icon/color/substra-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/substra-framework/icon/color/substra-framework-icon-color.svg
   accepted_at: "2021-03-25"
   maturity: incubating
   repositories:
@@ -521,7 +521,7 @@
   display_name: TonY
   description: TonY is a framework to natively run deep learning frameworks on Apache Hadoop
   category: deep learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/tony/icon/color/TonY-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/tony/icon/color/tony-icon-color.svg
   accepted_at: "2021-07-15"
   maturity: incubating
   repositories:
@@ -534,7 +534,7 @@
   display_name: BeyondML
   description: BeyondML is a framework for developing sparse neural networks that can perform multiple tasks across multiple data domains.
   category: deep learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/BeyondML/icon/color/BeyondML_icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/beyondml/icon/color/beyondml-icon-color.svg
   accepted_at: "2022-06-16"
   maturity: sandbox
   repositories:
@@ -547,7 +547,7 @@
   display_name: FlagAI
   description: FlagAI (Fast LArge-scale General AI models) is a fast, easy-to-use and extensible toolkit for large-scale models.
   category: deep learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/flagai/icon/color/flagAI_icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/flagai/icon/color/flagai-icon-color.svg
   accepted_at: "2022-06-30"
   maturity: sandbox
   repositories:
@@ -560,7 +560,7 @@
   display_name: FATE
   description: FATE (Federated AI Technology Enabler) is the world's first industrial grade federated learning open source framework to enable enterprises and institutions to collaborate on data while protecting data security and privacy.
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/fate/color/fate-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/federatedai/primary/color/federatedai-primary-color.svg
   accepted_at: "2022-07-28"
   maturity: incubating
   repositories:
@@ -605,7 +605,7 @@
   display_name: OpenDataology
   description: Best practices for AI dataset metadata and license compliance
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/opendataology/icon/color/OpenDataology-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/opendatao/icon/color/opendatao-icon-color.svg
   accepted_at: "2022-08-11"
   maturity: sandbox
   repositories:
@@ -630,7 +630,7 @@
   display_name: CLAIMED
   description: The goal of CLAIMED is to enable low-code/no-code rapid prototyping style programming to seamlessly CI/CD into production
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/claimed/color/claimed-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/claimed/primary/color/claimed-primary-color.svg
   accepted_at: "2022-11-17"
   maturity: sandbox
   repositories:
@@ -643,7 +643,7 @@
   display_name: Xtreme1
   description: "The Next GEN Platform for Multisensory Training Data. #3D annotation, lidar-camera fusion annotation, image annotation and visualation tools are supported!"
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/xtreme1/icon/color/xtreme1_icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/xtreme1/icon/color/xtreme1-icon-color.svg
   accepted_at: "2022-12-01"
   maturity: sandbox
   repositories:
@@ -682,7 +682,7 @@
   display_name: DeepRec
   description: DeepRec is a high-performance recommendation deep learning framework based on TensorFlow
   category: deep learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/DeepRec/icon/color/deep-rec-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/deeprec/icon/color/deeprec-icon-color.svg
   accepted_at: "2023-06-04"
   maturity: sandbox
   repositories:
@@ -695,7 +695,7 @@
   display_name: LakeSoul
   description: LakeSoul is a cloud-native Lakehouse framework developed by DMetaSoul team, and supports scalable metadata management, ACID transactions, efficient and flexible upsert operation, schema evolution, and unified streaming & batch processing
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/LakeSoul/icon/color/LakeSoul_Color_Icon.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/lakesoul/icon/color/lakesoul-icon-color.svg
   accepted_at: "2023-05-04"
   maturity: sandbox
   repositories:
@@ -708,7 +708,7 @@
   display_name: Intersectional Fairness
   description: Intersectional Fairness (ISF) is a bias detection and mitigation technology for intersectional bias, which combinations of multiple protected attributes cause
   category: trusted & responsible ai
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/isf/color/Intersectional_Fairness_logo_Color_Icon.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/intersectional-fairness/icon/color/intersectional-fairness-icon-color.svg
   accepted_at: "2023-06-15"
   maturity: sandbox
   repositories:
@@ -721,7 +721,7 @@
   display_name: Recommenders
   description: Best Practices on Recommendation Systems
   category: machine learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/recommenders/color/recommenders_color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/recommenders/primary/color/recommenders-primary-color.svg
   accepted_at: "2023-06-29"
   maturity: sandbox
   repositories:
@@ -734,7 +734,7 @@
   display_name: ShaderNN
   description: ShaderNN is a lightweight deep learning inference framework optimized for Convolutional Neural Networks on mobile platforms
   category: deep learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/ShaderNN/color/ShaderNN-Color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/shadernn/horizontal/color/shadernn-horizontal-color.svg
   accepted_at: "2023-07-13"
   maturity: sandbox
   repositories:
@@ -746,8 +746,8 @@
 - name: deepcausality
   display_name: DeepCausality
   description: Hyper-geometric computational causality library for Rust
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/deepcausality/color/DeepCausality_logo_color_icon.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/deepcausality/white/DeepCausality_logo_white_icon.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/deepcausality/icon/color/deepcausality-icon-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/deepcausality/icon/white/deepcausality-icon-white.svg
   category: machine learning
   accepted_at: "2023-08-10"
   maturity: sandbox
@@ -761,7 +761,7 @@
   display_name: SapientML
   description: Generative AutoML for Tabular Data
   category: machine learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/sapientml/svg/SapientML_positive_icon.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/sapientml/icon/positive/sapientml-icon-positive.svg
   accepted_at: "2023-08-24"
   maturity: sandbox
   repositories:
@@ -778,8 +778,8 @@
   display_name: Bitol
   description: Home of the Open Data Contract Standard (ODCS)
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/bitol/icon/color/Bitol_Logo_icon_color.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/bitol/icon/white/Bitol_Logo_icon_white.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/bitol/icon/color/bitol-icon-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/bitol/icon/white/bitol-icon-white.svg
   accepted_at: "2023-11-03"
   maturity: incubating
   repositories:
@@ -792,8 +792,8 @@
   display_name: RWKV
   description: RWKV infctx trainer, for training arbitary context sizes, to 10k and beyond!
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/rwkv/llm/color/rwkv_language_color.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/rwkv/llm/white/rwkv_language_white.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/rwkv/language_model/color/rwkv-language_model-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/rwkv/language_model/white/rwkv-language_model-white.svg
   accepted_at: "2023-12-01"
   maturity: incubating
   repositories:
@@ -834,8 +834,8 @@
   display_name: IREE
   description: A retargetable MLIR-based machine learning compiler and runtime toolkit
   category: machine learning
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/IREE/icon/color/IREE_Logo_Icon.svg
-  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/IREE/icon/white/IREE_Logo_Icon_White.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/iree/icon/color/iree-icon-color.svg
+  logo_dark_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/iree/icon/white/iree-icon-white.svg
   accepted_at: "2024-05-02"
   maturity: sandbox
   repositories:
@@ -878,7 +878,7 @@
   display_name: Unity Catalog
   description: Open, Multi-modal Catalog for Data & AI
   category: data
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/unity_catalog/icon/color/SVG/uc_icon_color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/main/projects/unity-catalog/icon/color/unity-catalog-icon-color.svg
   maturity: sandbox
   repositories:
     - name: unitycatalog
@@ -907,7 +907,7 @@
   display_name: DLRover
   description: "DLRover: An Automatic Distributed Deep Learning System"
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/refs/heads/main/projects/dl-rover/color/dl-rover-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/refs/heads/main/projects/dlrover/primary/color/dlrover-primary-color.svg
   maturity: sandbox
   repositories:
     - name: dlrover
@@ -919,7 +919,7 @@
   display_name: Delta Lake
   description: An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs
   category: model
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/refs/heads/main/projects/DeltaLake/icon/DeltaLake-icon-color.svg
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/refs/heads/main/projects/deltalake/icon/color/deltalake-icon-color.svg
   maturity: incubating
   repositories:
     - name: delta
@@ -956,7 +956,7 @@
   display_name: Open Model Initiative
   description: A repository for establishing and maintaining standardized model formats across the open-source media ecosystem.
   category: generative ai
-  logo_url: https://raw.githubusercontent.com/lfai/artwork/refs/heads/main/projects/omi/icon/color/OpenModelInitiative_icon-color.png
+  logo_url: https://raw.githubusercontent.com/lfai/artwork/refs/heads/main/projects/open-model-initiative/icon/color/open-model-initiative-icon-color.png
   maturity: sandbox
   repositories:
     - name: OMI-Model-Standards

@@ -28,8 +28,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: 'eafd6d64-db79-40ea-9936-081e1bb9f980',
           updated_at: 1645138093,
         },
@@ -73,8 +71,6 @@ const tests: Test[] = [
               security_policy: false,
             },
           },
-          errors: null,
-
           report_id: '08ba4671-dd4c-4567-a216-e299cc0ac39f',
           updated_at: 1645138031,
         },
@@ -123,8 +119,6 @@ const tests: Test[] = [
               security_policy: false,
             },
           },
-          errors: null,
-
           report_id: '08ba4671-dd4c-4567-a216-e299cc0ac39f',
           updated_at: 1645138031,
         },
@@ -155,8 +149,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: 'eafd6d64-db79-40ea-9936-081e1bb9f980',
           updated_at: 1645138093,
         },
@@ -188,8 +180,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: '7376f1a4-0d40-4ee3-bdf3-8bbce13d4ec9',
           updated_at: 1645138093,
         },
@@ -217,8 +207,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: 'ae7b3c76-bbd7-43b0-a03b-8420c77abf71',
           updated_at: 1645138094,
         },
@@ -246,8 +234,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: '4ae8ed7d-dc6c-46bd-b88d-05a8df7933b0',
           updated_at: 1645138094,
         },
@@ -275,8 +261,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: '065d234e-f627-4cb2-b52b-6e70e69e294f',
           updated_at: 1645138093,
         },
@@ -304,8 +288,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: 'eafd6d64-db79-40ea-9936-081e1bb9f980',
           updated_at: 1645138093,
         },
@@ -349,8 +331,6 @@ const tests: Test[] = [
               security_policy: false,
             },
           },
-          errors: null,
-
           report_id: '08ba4671-dd4c-4567-a216-e299cc0ac39f',
           updated_at: 1645138031,
         },
@@ -399,8 +379,6 @@ const tests: Test[] = [
               security_policy: false,
             },
           },
-          errors: null,
-
           report_id: '08ba4671-dd4c-4567-a216-e299cc0ac39f',
           updated_at: 1645138031,
         },
@@ -430,8 +408,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: '065d234e-f627-4cb2-b52b-6e70e69e294f',
           updated_at: 1645138093,
         },
@@ -459,8 +435,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: '7376f1a4-0d40-4ee3-bdf3-8bbce13d4ec9',
           updated_at: 1645138093,
         },
@@ -488,8 +462,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: 'ae7b3c76-bbd7-43b0-a03b-8420c77abf71',
           updated_at: 1645138094,
         },
@@ -517,8 +489,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
-
           report_id: 'eafd6d64-db79-40ea-9936-081e1bb9f980',
           updated_at: 1645138093,
         },
@@ -546,7 +516,6 @@ const tests: Test[] = [
               license_spdx_id: 'Apache-2.0',
             },
           },
-          errors: null,
           report_id: '4ae8ed7d-dc6c-46bd-b88d-05a8df7933b0',
           updated_at: 1645138094,
         },

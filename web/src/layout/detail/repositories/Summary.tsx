@@ -4,8 +4,9 @@ import { VscGithub } from 'react-icons/vsc';
 import { useLocation, useNavigate } from 'react-router-dom';
 
 import { CATEGORY_ICONS, SECTIONS } from '../../../data';
-import { Repository, ScoreType, SectionInfo } from '../../../types';
+import { Repository, RepositoryWithReportData, ScoreType, SectionInfo } from '../../../types';
 import getCheckSets from '../../../utils/getCheckSets';
+import hasReportData from '../../../utils/hasReportData';
 import BadgeCell from './BadgeCell';
 import styles from './Summary.module.css';
 
@@ -29,7 +30,9 @@ const Summary = (props: Props) => {
     );
   };
 
-  if (props.repositories.length === 0) return null;
+  const repositories = props.repositories.filter(hasReportData);
+
+  if (repositories.length === 0) return null;
 
   return (
     <div className="pt-2 mb-4 mb-md-5">
@@ -66,8 +69,7 @@ const Summary = (props: Props) => {
           </tr>
         </thead>
         <tbody>
-          {props.repositories.map((repo: Repository) => {
-            if (isUndefined(repo.report)) return null;
+          {repositories.map((repo: RepositoryWithReportData) => {
             const checkSets = getCheckSets(repo);
             return (
               <tr key={`summary_${repo.repository_id}`}>

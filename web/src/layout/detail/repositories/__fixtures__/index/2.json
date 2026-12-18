@@ -128,6 +128,7 @@
           }
         }
       },
+      "errors": "error linting repository: error cloning repository",
       "report_id": "8209355e-acab-4056-a0b6-e9bedb982374",
       "updated_at": 1649234201
     },

@@ -29,7 +29,6 @@ returns json as $$
                         'report_id', report_id,
                         'check_sets', check_sets,
                         'data', data,
-                        'errors', errors,
                         'updated_at', floor(extract(epoch from updated_at))
                     )
                     from report

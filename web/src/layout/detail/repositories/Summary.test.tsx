@@ -89,7 +89,7 @@ describe('Summary', () => {
     });
   });
 
-  it('renders component when one of the repos failed', () => {
+  it('does not render repository without report data', () => {
     const repositories = getRepositories('2');
     render(
       <Router>
@@ -106,18 +106,18 @@ describe('Summary', () => {
     expect(screen.getByText('Legal')).toBeInTheDocument();
     expect(screen.getByText('Agent Readiness')).toBeInTheDocument();
 
-    expect(screen.getByText('go-control-panel')).toBeInTheDocument();
+    expect(screen.queryByText('go-control-panel')).toBeNull();
     expect(screen.getByText('envoy')).toBeInTheDocument();
 
     const btns = screen.getAllByRole('button', { name: /Go from summary to section:/i });
-    expect(btns).toHaveLength(2);
+    expect(btns).toHaveLength(1);
 
     expect(screen.getByText('75')).toBeInTheDocument();
     expect(screen.getByText('100')).toBeInTheDocument();
 
     expect(screen.getAllByText('90')).toHaveLength(2);
     expect(screen.getAllByText('87')).toHaveLength(2);
-    expect(screen.getAllByText('n/a')).toHaveLength(8);
+    expect(screen.getAllByText('n/a')).toHaveLength(1);
   });
 
   it('renders component', async () => {

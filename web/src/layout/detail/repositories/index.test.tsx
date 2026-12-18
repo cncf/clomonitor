@@ -89,7 +89,8 @@ describe('RepositoriesList', () => {
       expect(anchorBtns[23]).toHaveAttribute('aria-label', 'Link to anchor sdk-python');
     });
 
-    it('renders component when one repo fails', () => {
+    it('does not render processing errors', () => {
+      // Fixture keeps errors, with and without report data, to mimic historical snapshot payloads
       const repositories = getRepositories('2');
       render(
         <Router>
@@ -97,8 +98,22 @@ describe('RepositoriesList', () => {
         </Router>
       );
 
-      expect(screen.getByText('error running dco check')).toBeInTheDocument();
-      expect(screen.getByText('-')).toBeInTheDocument();
+      expect(screen.getAllByText('envoy').length).toBeGreaterThan(0);
+      expect(screen.queryByRole('alert')).toBeNull();
+      expect(screen.queryByText(/error running dco check/)).toBeNull();
+      expect(screen.queryByText(/error cloning repository/)).toBeNull();
+    });
+
+    it('does not render repository without report data', () => {
+      const repositories = getRepositories('2');
+      render(
+        <Router>
+          <RepositoriesList {...defaultProps} repositories={repositories} />
+        </Router>
+      );
+
+      expect(screen.getAllByTestId('repository-info')).toHaveLength(3);
+      expect(screen.queryByText('go-control-panel')).toBeNull();
     });
 
     it('does not render repository without report', () => {

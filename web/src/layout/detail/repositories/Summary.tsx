@@ -67,7 +67,7 @@ const Summary = (props: Props) => {
         </thead>
         <tbody>
           {props.repositories.map((repo: Repository) => {
-            if (isUndefined(repo.report)) return null;
+            if (isUndefined(repo.report) || isUndefined(repo.report.data)) return null;
             const checkSets = getCheckSets(repo);
             return (
               <tr key={`summary_${repo.repository_id}`}>

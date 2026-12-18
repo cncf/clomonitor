@@ -2,11 +2,9 @@ import { CheckSetBadge } from 'clo-ui/components/CheckSetBadge';
 import { ExternalLink } from 'clo-ui/components/ExternalLink';
 import { RoundScore } from 'clo-ui/components/RoundScore';
 import { scrollToTop } from 'clo-ui/utils/scrollToTop';
-import { formatDistanceToNowStrict, fromUnixTime } from 'date-fns';
 import { isUndefined } from 'lodash';
 import { useEffect, useRef, useState } from 'react';
 import { GoLink } from 'react-icons/go';
-import { HiExclamation } from 'react-icons/hi';
 import { VscGithub } from 'react-icons/vsc';
 import { useLocation, useNavigate } from 'react-router-dom';
 
@@ -94,7 +92,7 @@ const RepositoriesList = (props: Props) => {
       {repositories.length > 1 && <Summary repositories={repositories} scrollIntoView={props.scrollIntoView} />}
 
       {repositories.map((repo: Repository) => {
-        if (isUndefined(repo.report)) return null;
+        if (isUndefined(repo.report) || isUndefined(repo.report.data)) return null;
         const report = repo.report;
         const checkSets = getCheckSets(repo);
         return (
@@ -148,45 +146,27 @@ const RepositoriesList = (props: Props) => {
               </div>
             </div>
             <div>
-              {report.errors && report.errors !== '' && (
-                <div className="my-2">
-                  <div className={`alert alert-warning mb-0 rounded-0 ${styles.alert}`} role="alert">
-                    <div className="alert-heading mb-3">
-                      <HiExclamation className="me-2" />
-                      <span className="fw-bold">
-                        Something went wrong processing this repository{' '}
-                        {formatDistanceToNowStrict(fromUnixTime(report.updated_at), { addSuffix: true })}
-                      </span>
-                    </div>
-                    <pre className={`d-block p-3 mb-0 w-100 overflow-auto ${styles.error}`}>{report.errors}</pre>
-                  </div>
-                </div>
-              )}
-              {report.data && (
-                <>
-                  {SECTIONS.map((section: SectionInfo) => {
-                    const data = report.data[section.type];
-                    if (isUndefined(data) || data === null) return null;
-                    return (
-                      <Row
-                        key={`${report.report_id}_${section.type}`}
-                        repoName={repo.name}
-                        reportId={report.report_id}
-                        name={section.type}
-                        label={section.name}
-                        data={data}
-                        icon={section.icon}
-                        score={!isUndefined(repo.score) ? repo.score[section.type] : undefined}
-                        advisory={section.advisory}
-                        referenceUrl={section.referenceUrl}
-                        recommendedTemplates={section.recommendedTemplates?.(checkSets)}
-                        getAnchorLink={getAnchorLink}
-                        repoUrl={section.showRepoUrl ? repo.url : undefined}
-                      />
-                    );
-                  })}
-                </>
-              )}
+              {SECTIONS.map((section: SectionInfo) => {
+                const data = report.data[section.type];
+                if (isUndefined(data) || data === null) return null;
+                return (
+                  <Row
+                    key={`${report.report_id}_${section.type}`}
+                    repoName={repo.name}
+                    reportId={report.report_id}
+                    name={section.type}
+                    label={section.name}
+                    data={data}
+                    icon={section.icon}
+                    score={!isUndefined(repo.score) ? repo.score[section.type] : undefined}
+                    advisory={section.advisory}
+                    referenceUrl={section.referenceUrl}
+                    recommendedTemplates={section.recommendedTemplates?.(checkSets)}
+                    getAnchorLink={getAnchorLink}
+                    repoUrl={section.showRepoUrl ? repo.url : undefined}
+                  />
+                );
+              })}
             </div>
           </div>
         );

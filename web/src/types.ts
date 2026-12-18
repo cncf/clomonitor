@@ -47,7 +47,6 @@ export interface Report {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   data?: CoreReport | any;
   check_sets?: CheckSet[];
-  errors?: string | null;
   report_id: string;
   updated_at: number;
 }

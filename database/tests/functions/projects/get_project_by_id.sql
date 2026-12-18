@@ -10,7 +10,11 @@ select is(
 );
 
 -- Seed some data
+
+-- Foundation owning the projects
 insert into foundation values ('cncf', 'CNCF', 'http://127.0.0.1:8080/cncf.yaml');
+
+-- Project with all fields set
 insert into project (
     project_id,
     name,
@@ -44,6 +48,8 @@ insert into project (
     'sandbox',
     'cncf'
 );
+
+-- Project with only required fields
 insert into project (
     project_id,
     name,
@@ -69,6 +75,30 @@ insert into project (
     'sandbox',
     'cncf'
 );
+
+-- Older snapshot of the project with all fields set
+insert into project_snapshot (
+    project_id,
+    date,
+    data
+) values (
+    '00000000-0001-0000-0000-000000000000',
+    '2022-01-01',
+    '{"k": "v"}'
+);
+
+-- Newer snapshot of the project with all fields set
+insert into project_snapshot (
+    project_id,
+    date,
+    data
+) values (
+    '00000000-0001-0000-0000-000000000000',
+    '2022-01-02',
+    '{"k": "v"}'
+);
+
+-- Repository of the project with all fields set
 insert into repository (
     repository_id,
     name,
@@ -86,6 +116,8 @@ insert into repository (
     '{"k": "v", "agent_readiness": 86.0, "agent_readiness_weight": 14}',
     '00000000-0001-0000-0000-000000000000'
 );
+
+-- Repository of the project with only required fields
 insert into repository (
     repository_id,
     name,
@@ -103,10 +135,14 @@ insert into repository (
     '{"k": "v"}',
     '00000000-0002-0000-0000-000000000000'
 );
+
+-- Report of the repository of the project with all fields set (its processing
+-- errors must not be exposed)
 insert into report (
     report_id,
     check_sets,
     data,
+    errors,
     updated_at,
     repository_id
 ) values (
@@ -120,9 +156,12 @@ insert into report (
         },
         "k": "v"
     }',
+    'error linting repository: internal details',
     '2022-02-24 09:40:42.695654+01',
     '00000000-0000-0001-0000-000000000000'
 );
+
+-- Report of the repository of the project with only required fields
 insert into report (
     report_id,
     check_sets,
@@ -135,24 +174,6 @@ insert into report (
     '{"k": "v"}',
     '2022-02-24 09:40:42.695654+01',
     '00000000-0000-0002-0000-000000000000'
-);
-insert into project_snapshot (
-    project_id,
-    date,
-    data
-) values (
-    '00000000-0001-0000-0000-000000000000',
-    '2022-01-01',
-    '{"k": "v"}'
-);
-insert into project_snapshot (
-    project_id,
-    date,
-    data
-) values (
-    '00000000-0001-0000-0000-000000000000',
-    '2022-01-02',
-    '{"k": "v"}'
 );
 
 -- Run some tests
@@ -210,7 +231,7 @@ select is(
         "updated_at": 1645692042,
         "foundation": "cncf"
     }'::jsonb,
-    'Project returned as a json object'
+    'Project returned as a json object without report errors'
 );
 
 -- Project with only required fields and no snapshots (null fields stripped,

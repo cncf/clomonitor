@@ -22,6 +22,7 @@ import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import API from '../../api';
 import { AppContext } from '../../context/AppContextProvider';
 import { ProjectDetail } from '../../types';
+import hasReportData from '../../utils/hasReportData';
 import updateMetaIndex from '../../utils/updateMetaIndex';
 import CategoriesSummary from '../common/CategoriesSummary';
 import ProjectDropdown from '../common/ProjectDropdown';
@@ -138,6 +139,9 @@ const Detail = (props: Props) => {
       }
     }
   }, [activeDate]);
+
+  // Category links point to a repository card, so only repositories with report data count
+  const repositoriesWithReportData = detail ? detail.repositories.filter(hasReportData) : [];
 
   return (
     <>
@@ -288,7 +292,9 @@ const Detail = (props: Props) => {
                       <div className="pt-2">
                         <CategoriesSummary
                           score={detail.score}
-                          repoName={detail.repositories.length === 1 ? detail.repositories[0].name : undefined}
+                          repoName={
+                            repositoriesWithReportData.length === 1 ? repositoriesWithReportData[0].name : undefined
+                          }
                           scrollIntoView={scrollIntoView}
                           bigSize
                           withLinks

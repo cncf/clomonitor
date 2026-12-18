@@ -127,6 +127,47 @@ describe('RepositoriesList', () => {
       expect(screen.queryByText('grpc.io')).toBeNull();
     });
 
+    it('does not render summary when only one repository has report data', () => {
+      // Create the input fixture
+      const repositories = getRepositories('2').filter((repo: Repository) =>
+        ['go-control-panel', 'envoy'].includes(repo.name)
+      );
+      expect(repositories).toHaveLength(2);
+
+      // Render the component fixture
+      render(
+        <Router>
+          <RepositoriesList {...defaultProps} repositories={repositories} />
+        </Router>
+      );
+
+      // Verify the expected state
+      expect(screen.getByText('Repositories')).toBeInTheDocument();
+      expect(screen.queryByTestId('repositories-summary')).toBeNull();
+      expect(screen.getAllByTestId('repository-info')).toHaveLength(1);
+      expect(screen.getAllByText('envoy').length).toBeGreaterThan(0);
+      expect(screen.queryByText('go-control-panel')).toBeNull();
+    });
+
+    it('does not render component when no repository has report data', () => {
+      // Create the input fixture
+      const repositories = [
+        ...getRepositories('2').filter((repo: Repository) => repo.name === 'go-control-panel'),
+        ...getRepositories('3').filter((repo: Repository) => repo.name === 'grpc.io'),
+      ];
+      expect(repositories).toHaveLength(2);
+
+      // Render the component fixture
+      const { container } = render(
+        <Router>
+          <RepositoriesList {...defaultProps} repositories={repositories} />
+        </Router>
+      );
+
+      // Verify the expected state
+      expect(container).toBeEmptyDOMElement();
+    });
+
     it('clicks anchor link', async () => {
       const repositories = getRepositories('1');
       render(

@@ -43,6 +43,8 @@ export interface Repository extends BaseRepository {
   report?: Report;
 }
 
+export type RepositoryWithReportData = Repository & { report: Report };
+
 export interface Report {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   data?: CoreReport | any;

@@ -120,6 +120,22 @@ describe('Summary', () => {
     expect(screen.getAllByText('n/a')).toHaveLength(1);
   });
 
+  it('does not render component when no repository has report data', () => {
+    // Create the input fixture
+    const repositories = getRepositories('2').filter((repo: Repository) => repo.name === 'go-control-panel');
+    expect(repositories).toHaveLength(1);
+
+    // Render the component fixture
+    const { container } = render(
+      <Router>
+        <Summary {...defaultProps} repositories={repositories} />
+      </Router>
+    );
+
+    // Verify the expected state
+    expect(container).toBeEmptyDOMElement();
+  });
+
   it('renders component', async () => {
     const repositories = getRepositories('1');
     render(

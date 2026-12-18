@@ -3,14 +3,15 @@ import { ExternalLink } from 'clo-ui/components/ExternalLink';
 import { RoundScore } from 'clo-ui/components/RoundScore';
 import { scrollToTop } from 'clo-ui/utils/scrollToTop';
 import { isUndefined } from 'lodash';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { GoLink } from 'react-icons/go';
 import { VscGithub } from 'react-icons/vsc';
 import { useLocation, useNavigate } from 'react-router-dom';
 
 import { SECTIONS } from '../../../data';
-import { Repository, SectionInfo } from '../../../types';
+import { Repository, RepositoryWithReportData, SectionInfo } from '../../../types';
 import getCheckSets from '../../../utils/getCheckSets';
+import hasReportData from '../../../utils/hasReportData';
 import sortRepos from '../../../utils/sortRepos';
 import Row from '../report/Row';
 import styles from './RepositoriesList.module.css';
@@ -27,7 +28,9 @@ const RepositoriesList = (props: Props) => {
   const { hash, state, pathname } = useLocation();
   const navigate = useNavigate();
   const ref = useRef<HTMLDivElement | null>(null);
-  const [repositories, setRepositories] = useState<Repository[]>([]);
+
+  // Leave out repositories without report data so they don't count towards the summary
+  const repositories = useMemo(() => sortRepos(props.repositories).filter(hasReportData), [props.repositories]);
 
   const getAnchorLink = (anchorName: string, className?: string): JSX.Element => (
     <button
@@ -49,10 +52,6 @@ const RepositoriesList = (props: Props) => {
   );
 
   useEffect(() => {
-    setRepositories(sortRepos(props.repositories));
-  }, [props.repositories]);
-
-  useEffect(() => {
     let timer: NodeJS.Timeout | undefined;
 
     const cleanInterval = () => {
@@ -63,7 +62,7 @@ const RepositoriesList = (props: Props) => {
 
     if (hash === '') {
       scrollToTop();
-    } else {
+    } else if (repositories.length > 0) {
       // We need to check if element is in the DOM
       timer = setInterval(() => {
         if (ref && ref.current) {
@@ -88,11 +87,10 @@ const RepositoriesList = (props: Props) => {
         </div>
       </div>
 
-      {/* Summary - only when more than 1 repository */}
+      {/* Summary - only when more than 1 repository with report data */}
       {repositories.length > 1 && <Summary repositories={repositories} scrollIntoView={props.scrollIntoView} />}
 
-      {repositories.map((repo: Repository) => {
-        if (isUndefined(repo.report) || isUndefined(repo.report.data)) return null;
+      {repositories.map((repo: RepositoryWithReportData) => {
         const report = repo.report;
         const checkSets = getCheckSets(repo);
         return (
